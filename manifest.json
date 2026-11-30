@@ -1,0 +1,14 @@
+{
+  "name": "立地防災チェック",
+  "short_name": "立地防災",
+  "description": "住所を入れるか地図をタップすると、その場所の災害リスクの目安を国の地図から読み取ります。",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#F8F8F8",
+  "theme_color": "#587649",
+  "lang": "ja",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
